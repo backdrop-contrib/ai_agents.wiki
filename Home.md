@@ -1,5 +1,3 @@
-## AI Agents
-
 Use AI Agents to give a model instructions and a defined set of actions it can
 take through AI Tools. Run an agent from the admin interface, Bee, or PHP.
 
